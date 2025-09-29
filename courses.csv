@@ -1,0 +1,225 @@
+CourseID,Title,Description,Difficulty,Tags,Prereqs,Major,College
+CSE 10001,Programming I,"Python, problem solving, control flow",Beginner,"Programming,Python,CS",,Computer Science,College of Engineering
+CSE 10002,Programming II,"OOP, data structures in Python/Java",Beginner,"OOP,Programming,CS",,Computer Science,College of Engineering
+CSE 10003,Data Structures,"lists, trees, graphs, hash tables, complexity",Beginner,"Data Structures,Algorithms,CS",,Computer Science,College of Engineering
+CSE 10004,Algorithms,"sorting, searching, greedy, DP, graphs",Beginner,"Algorithms,CS",,Computer Science,College of Engineering
+CSE 20001,Databases,"SQL, normalization, indexing, transactions",Intermediate,"Databases,SQL,Backend",CSE 10001,Computer Science,College of Engineering
+CSE 20002,Web Development,"HTML, CSS, JS, Flask APIs and auth",Intermediate,"Web,Flask,Frontend",CSE 10001,Computer Science,College of Engineering
+CSE 20003,Operating Systems,"processes, threads, scheduling, memory",Intermediate,"Systems,OS,Concurrency",CSE 10001,Computer Science,College of Engineering
+CSE 20004,Computer Networks,"TCP/IP, routing, sockets, HTTP",Intermediate,"Networks,Systems",CSE 10001,Computer Science,College of Engineering
+CSE 30001,Machine Learning,"regression, classification, evaluation",Intermediate,"ML,AI,Data Science",CSE 20001,Computer Science,College of Engineering
+CSE 30002,Deep Learning,"neural nets, CNN/RNN, training tricks",Intermediate,"Deep Learning,AI",CSE 20001,Computer Science,College of Engineering
+CSE 30003,Software Engineering,"requirements, testing, version control",Intermediate,"SE,Git,Testing",CSE 20001,Computer Science,College of Engineering
+CSE 30004,Cloud Computing,"containers, orchestration, basic AWS",Intermediate,"Cloud,DevOps",CSE 20001,Computer Science,College of Engineering
+CSE 40001,Cybersecurity,"threats, crypto basics, secure coding",Advanced,"Security,Crypto",CSE 30001,Computer Science,College of Engineering
+CSE 40002,Programming I,"Python, problem solving, control flow",Advanced,"Programming,Python,CS",CSE 30001,Computer Science,College of Engineering
+CSE 40003,Programming II,"OOP, data structures in Python/Java",Advanced,"OOP,Programming,CS",CSE 30001,Computer Science,College of Engineering
+CSE 40004,Data Structures,"lists, trees, graphs, hash tables, complexity",Advanced,"Data Structures,Algorithms,CS",CSE 30001,Computer Science,College of Engineering
+ECE 10001,Circuits I,"DC analysis, KCL/KVL, op-amps",Beginner,"Circuits,Electronics",,Electrical Engineering,College of Engineering
+ECE 10002,Circuits II,"AC analysis, frequency response, filters",Beginner,"Circuits,AC,Filters",,Electrical Engineering,College of Engineering
+ECE 10003,Signals and Systems,"LTI systems, convolution, Fourier",Beginner,"Signals,Systems",,Electrical Engineering,College of Engineering
+ECE 10004,Digital Logic,combinational and sequential logic,Beginner,"Digital,Logic,Hardware",,Electrical Engineering,College of Engineering
+ECE 20001,Microcontrollers,"embedded C, GPIO, timers, UART/SPI/I2C",Intermediate,"Embedded,MCU",ECE 10001,Electrical Engineering,College of Engineering
+ECE 20002,Communication Systems,"AM/FM, digital mod/demod, SNR",Intermediate,"Comms,DSP",ECE 10001,Electrical Engineering,College of Engineering
+ECE 20003,Control Systems,"feedback, stability, PID",Intermediate,"Control,Systems",ECE 10001,Electrical Engineering,College of Engineering
+ECE 20004,VLSI Design,"CMOS, layout, timing",Intermediate,"VLSI,Hardware",ECE 10001,Electrical Engineering,College of Engineering
+ECE 30001,Circuits I,"DC analysis, KCL/KVL, op-amps",Intermediate,"Circuits,Electronics",ECE 20001,Electrical Engineering,College of Engineering
+ECE 30002,Circuits II,"AC analysis, frequency response, filters",Intermediate,"Circuits,AC,Filters",ECE 20001,Electrical Engineering,College of Engineering
+ECE 30003,Signals and Systems,"LTI systems, convolution, Fourier",Intermediate,"Signals,Systems",ECE 20001,Electrical Engineering,College of Engineering
+ECE 30004,Digital Logic,combinational and sequential logic,Intermediate,"Digital,Logic,Hardware",ECE 20001,Electrical Engineering,College of Engineering
+ECE 40001,Microcontrollers,"embedded C, GPIO, timers, UART/SPI/I2C",Advanced,"Embedded,MCU",ECE 30001,Electrical Engineering,College of Engineering
+ECE 40002,Communication Systems,"AM/FM, digital mod/demod, SNR",Advanced,"Comms,DSP",ECE 30001,Electrical Engineering,College of Engineering
+ECE 40003,Control Systems,"feedback, stability, PID",Advanced,"Control,Systems",ECE 30001,Electrical Engineering,College of Engineering
+ECE 40004,VLSI Design,"CMOS, layout, timing",Advanced,"VLSI,Hardware",ECE 30001,Electrical Engineering,College of Engineering
+ME 10001,Statics,equilibrium of particles and rigid bodies,Beginner,"Mechanics,Statics",,Mechanical Engineering,College of Engineering
+ME 10002,Dynamics,"kinematics, kinetics of particles, systems",Beginner,"Mechanics,Dynamics",,Mechanical Engineering,College of Engineering
+ME 10003,Thermodynamics,"energy, heat, work, cycles",Beginner,"Thermo,Energy",,Mechanical Engineering,College of Engineering
+ME 10004,Fluid Mechanics,"conservation laws, laminar/turbulent flow",Beginner,"Fluids,CFD",,Mechanical Engineering,College of Engineering
+ME 20001,Heat Transfer,"conduction, convection, radiation",Intermediate,"Heat,Thermo",ME 10001,Mechanical Engineering,College of Engineering
+ME 20002,Manufacturing Processes,"casting, machining, additive",Intermediate,Manufacturing,ME 10001,Mechanical Engineering,College of Engineering
+ME 20003,Mechanical Design,"stress/strain, failure theories",Intermediate,"Design,CAD",ME 10001,Mechanical Engineering,College of Engineering
+ME 20004,Statics,equilibrium of particles and rigid bodies,Intermediate,"Mechanics,Statics",ME 10001,Mechanical Engineering,College of Engineering
+ME 30001,Dynamics,"kinematics, kinetics of particles, systems",Intermediate,"Mechanics,Dynamics",ME 20001,Mechanical Engineering,College of Engineering
+ME 30002,Thermodynamics,"energy, heat, work, cycles",Intermediate,"Thermo,Energy",ME 20001,Mechanical Engineering,College of Engineering
+ME 30003,Fluid Mechanics,"conservation laws, laminar/turbulent flow",Intermediate,"Fluids,CFD",ME 20001,Mechanical Engineering,College of Engineering
+ME 30004,Heat Transfer,"conduction, convection, radiation",Intermediate,"Heat,Thermo",ME 20001,Mechanical Engineering,College of Engineering
+ME 40001,Manufacturing Processes,"casting, machining, additive",Advanced,Manufacturing,ME 30001,Mechanical Engineering,College of Engineering
+ME 40002,Mechanical Design,"stress/strain, failure theories",Advanced,"Design,CAD",ME 30001,Mechanical Engineering,College of Engineering
+ME 40003,Statics,equilibrium of particles and rigid bodies,Advanced,"Mechanics,Statics",ME 30001,Mechanical Engineering,College of Engineering
+ME 40004,Dynamics,"kinematics, kinetics of particles, systems",Advanced,"Mechanics,Dynamics",ME 30001,Mechanical Engineering,College of Engineering
+CE 10001,Statics,forces on structures; equilibrium,Beginner,"Statics,Structures",,Civil Engineering,College of Engineering
+CE 10002,Surveying,"measurement, mapping, GPS",Beginner,"Survey,GIS",,Civil Engineering,College of Engineering
+CE 10003,Structural Analysis,"beams, frames, deflection",Beginner,"Structures,Analysis",,Civil Engineering,College of Engineering
+CE 10004,Geotechnical Eng,"soil mechanics, consolidation, shear",Beginner,"Geotech,Soils",,Civil Engineering,College of Engineering
+CE 20001,Transportation Eng,"traffic flow, highway design",Intermediate,Transportation,CE 10001,Civil Engineering,College of Engineering
+CE 20002,Hydrology,"open-channel flow, watersheds",Intermediate,"Water,Hydrology",CE 10001,Civil Engineering,College of Engineering
+CE 20003,Concrete Design,"RC beams, slabs, columns",Intermediate,"Concrete,Design",CE 10001,Civil Engineering,College of Engineering
+CE 20004,Statics,forces on structures; equilibrium,Intermediate,"Statics,Structures",CE 10001,Civil Engineering,College of Engineering
+CE 30001,Surveying,"measurement, mapping, GPS",Intermediate,"Survey,GIS",CE 20001,Civil Engineering,College of Engineering
+CE 30002,Structural Analysis,"beams, frames, deflection",Intermediate,"Structures,Analysis",CE 20001,Civil Engineering,College of Engineering
+CE 30003,Geotechnical Eng,"soil mechanics, consolidation, shear",Intermediate,"Geotech,Soils",CE 20001,Civil Engineering,College of Engineering
+CE 30004,Transportation Eng,"traffic flow, highway design",Intermediate,Transportation,CE 20001,Civil Engineering,College of Engineering
+CE 40001,Hydrology,"open-channel flow, watersheds",Advanced,"Water,Hydrology",CE 30001,Civil Engineering,College of Engineering
+CE 40002,Concrete Design,"RC beams, slabs, columns",Advanced,"Concrete,Design",CE 30001,Civil Engineering,College of Engineering
+CE 40003,Statics,forces on structures; equilibrium,Advanced,"Statics,Structures",CE 30001,Civil Engineering,College of Engineering
+CE 40004,Surveying,"measurement, mapping, GPS",Advanced,"Survey,GIS",CE 30001,Civil Engineering,College of Engineering
+CHE 10001,Material & Energy Balances,"stoichiometry, reactors, separations",Beginner,"ChemE,Mass Balance",,Chemical Engineering,College of Engineering
+CHE 10002,Thermodynamics,"phase equilibria, properties, EOS",Beginner,"Thermo,ChemE",,Chemical Engineering,College of Engineering
+CHE 10003,Transport Phenomena,"momentum, heat, mass transfer",Beginner,"Transport,ChemE",,Chemical Engineering,College of Engineering
+CHE 10004,Reaction Engineering,"kinetics, reactor design",Beginner,"Reactor,Kinetics",,Chemical Engineering,College of Engineering
+CHE 20001,Process Control,"dynamic modeling, control loops",Intermediate,"Control,Process",CHE 10001,Chemical Engineering,College of Engineering
+CHE 20002,Process Design,"flowsheets, economics, optimization",Intermediate,"Design,Process",CHE 10001,Chemical Engineering,College of Engineering
+CHE 20003,Material & Energy Balances,"stoichiometry, reactors, separations",Intermediate,"ChemE,Mass Balance",CHE 10001,Chemical Engineering,College of Engineering
+CHE 20004,Thermodynamics,"phase equilibria, properties, EOS",Intermediate,"Thermo,ChemE",CHE 10001,Chemical Engineering,College of Engineering
+CHE 30001,Transport Phenomena,"momentum, heat, mass transfer",Intermediate,"Transport,ChemE",CHE 20001,Chemical Engineering,College of Engineering
+CHE 30002,Reaction Engineering,"kinetics, reactor design",Intermediate,"Reactor,Kinetics",CHE 20001,Chemical Engineering,College of Engineering
+CHE 30003,Process Control,"dynamic modeling, control loops",Intermediate,"Control,Process",CHE 20001,Chemical Engineering,College of Engineering
+CHE 30004,Process Design,"flowsheets, economics, optimization",Intermediate,"Design,Process",CHE 20001,Chemical Engineering,College of Engineering
+CHE 40001,Material & Energy Balances,"stoichiometry, reactors, separations",Advanced,"ChemE,Mass Balance",CHE 30001,Chemical Engineering,College of Engineering
+CHE 40002,Thermodynamics,"phase equilibria, properties, EOS",Advanced,"Thermo,ChemE",CHE 30001,Chemical Engineering,College of Engineering
+CHE 40003,Transport Phenomena,"momentum, heat, mass transfer",Advanced,"Transport,ChemE",CHE 30001,Chemical Engineering,College of Engineering
+CHE 40004,Reaction Engineering,"kinetics, reactor design",Advanced,"Reactor,Kinetics",CHE 30001,Chemical Engineering,College of Engineering
+BME 10001,Intro to BME,"biomedical measurements, physiology overview",Beginner,"BME,Bio",,Biomedical Engineering,College of Engineering
+BME 10002,Biomechanics,mechanics of biological tissues,Beginner,"Biomech,Bio",,Biomedical Engineering,College of Engineering
+BME 10003,Biomaterials,material properties in biological systems,Beginner,"Biomaterials,Materials",,Biomedical Engineering,College of Engineering
+BME 10004,Medical Imaging,MRI/CT/Ultrasound basics,Beginner,"Imaging,Signals",,Biomedical Engineering,College of Engineering
+BME 20001,Intro to BME,"biomedical measurements, physiology overview",Intermediate,"BME,Bio",BME 10001,Biomedical Engineering,College of Engineering
+BME 20002,Biomechanics,mechanics of biological tissues,Intermediate,"Biomech,Bio",BME 10001,Biomedical Engineering,College of Engineering
+BME 20003,Biomaterials,material properties in biological systems,Intermediate,"Biomaterials,Materials",BME 10001,Biomedical Engineering,College of Engineering
+BME 20004,Medical Imaging,MRI/CT/Ultrasound basics,Intermediate,"Imaging,Signals",BME 10001,Biomedical Engineering,College of Engineering
+BME 30001,Intro to BME,"biomedical measurements, physiology overview",Intermediate,"BME,Bio",BME 20001,Biomedical Engineering,College of Engineering
+BME 30002,Biomechanics,mechanics of biological tissues,Intermediate,"Biomech,Bio",BME 20001,Biomedical Engineering,College of Engineering
+BME 30003,Biomaterials,material properties in biological systems,Intermediate,"Biomaterials,Materials",BME 20001,Biomedical Engineering,College of Engineering
+BME 30004,Medical Imaging,MRI/CT/Ultrasound basics,Intermediate,"Imaging,Signals",BME 20001,Biomedical Engineering,College of Engineering
+BME 40001,Intro to BME,"biomedical measurements, physiology overview",Advanced,"BME,Bio",BME 30001,Biomedical Engineering,College of Engineering
+BME 40002,Biomechanics,mechanics of biological tissues,Advanced,"Biomech,Bio",BME 30001,Biomedical Engineering,College of Engineering
+BME 40003,Biomaterials,material properties in biological systems,Advanced,"Biomaterials,Materials",BME 30001,Biomedical Engineering,College of Engineering
+BME 40004,Medical Imaging,MRI/CT/Ultrasound basics,Advanced,"Imaging,Signals",BME 30001,Biomedical Engineering,College of Engineering
+MSE 10001,Intro to Materials,structure-property-processing relationships,Beginner,"Materials,Metals,Polymers",,Materials Science,College of Engineering
+MSE 10002,Materials Thermo,"phase diagrams, diffusion",Beginner,"Thermo,Materials",,Materials Science,College of Engineering
+MSE 10003,Materials Characterization,"XRD, SEM, TEM",Beginner,Characterization,,Materials Science,College of Engineering
+MSE 10004,Mechanical Behavior,"deformation, fracture",Beginner,"Mechanics,Materials",,Materials Science,College of Engineering
+MSE 20001,Intro to Materials,structure-property-processing relationships,Intermediate,"Materials,Metals,Polymers",MSE 10001,Materials Science,College of Engineering
+MSE 20002,Materials Thermo,"phase diagrams, diffusion",Intermediate,"Thermo,Materials",MSE 10001,Materials Science,College of Engineering
+MSE 20003,Materials Characterization,"XRD, SEM, TEM",Intermediate,Characterization,MSE 10001,Materials Science,College of Engineering
+MSE 20004,Mechanical Behavior,"deformation, fracture",Intermediate,"Mechanics,Materials",MSE 10001,Materials Science,College of Engineering
+MSE 30001,Intro to Materials,structure-property-processing relationships,Intermediate,"Materials,Metals,Polymers",MSE 20001,Materials Science,College of Engineering
+MSE 30002,Materials Thermo,"phase diagrams, diffusion",Intermediate,"Thermo,Materials",MSE 20001,Materials Science,College of Engineering
+MSE 30003,Materials Characterization,"XRD, SEM, TEM",Intermediate,Characterization,MSE 20001,Materials Science,College of Engineering
+MSE 30004,Mechanical Behavior,"deformation, fracture",Intermediate,"Mechanics,Materials",MSE 20001,Materials Science,College of Engineering
+MSE 40001,Intro to Materials,structure-property-processing relationships,Advanced,"Materials,Metals,Polymers",MSE 30001,Materials Science,College of Engineering
+MSE 40002,Materials Thermo,"phase diagrams, diffusion",Advanced,"Thermo,Materials",MSE 30001,Materials Science,College of Engineering
+MSE 40003,Materials Characterization,"XRD, SEM, TEM",Advanced,Characterization,MSE 30001,Materials Science,College of Engineering
+MSE 40004,Mechanical Behavior,"deformation, fracture",Advanced,"Mechanics,Materials",MSE 30001,Materials Science,College of Engineering
+MTH 10001,Calculus I,"limits, derivatives, integrals",Beginner,"Calculus,Math",,Mathematics,College of Natural Science
+MTH 10002,Calculus II,"integration techniques, series",Beginner,"Calculus,Math",,Mathematics,College of Natural Science
+MTH 10003,Multivariable Calculus,"partials, gradients, multiple integrals",Beginner,"Calculus,Vector",,Mathematics,College of Natural Science
+MTH 10004,Linear Algebra,"matrices, eigenvalues, vector spaces",Beginner,"Algebra,Linear",,Mathematics,College of Natural Science
+MTH 20001,Differential Equations,"ODEs, Laplace, systems",Intermediate,"DiffEq,Math",MTH 10001,Mathematics,College of Natural Science
+MTH 20002,Numerical Methods,"roots, interpolation, ODE/PDE numerics",Intermediate,"Numerical,Computing",MTH 10001,Mathematics,College of Natural Science
+MTH 20003,Discrete Math,"logic, sets, combinatorics, graphs",Intermediate,"Discrete,CS",MTH 10001,Mathematics,College of Natural Science
+MTH 20004,Calculus I,"limits, derivatives, integrals",Intermediate,"Calculus,Math",MTH 10001,Mathematics,College of Natural Science
+MTH 30001,Calculus II,"integration techniques, series",Intermediate,"Calculus,Math",MTH 20001,Mathematics,College of Natural Science
+MTH 30002,Multivariable Calculus,"partials, gradients, multiple integrals",Intermediate,"Calculus,Vector",MTH 20001,Mathematics,College of Natural Science
+MTH 30003,Linear Algebra,"matrices, eigenvalues, vector spaces",Intermediate,"Algebra,Linear",MTH 20001,Mathematics,College of Natural Science
+MTH 30004,Differential Equations,"ODEs, Laplace, systems",Intermediate,"DiffEq,Math",MTH 20001,Mathematics,College of Natural Science
+MTH 40001,Numerical Methods,"roots, interpolation, ODE/PDE numerics",Advanced,"Numerical,Computing",MTH 30001,Mathematics,College of Natural Science
+MTH 40002,Discrete Math,"logic, sets, combinatorics, graphs",Advanced,"Discrete,CS",MTH 30001,Mathematics,College of Natural Science
+MTH 40003,Calculus I,"limits, derivatives, integrals",Advanced,"Calculus,Math",MTH 30001,Mathematics,College of Natural Science
+MTH 40004,Calculus II,"integration techniques, series",Advanced,"Calculus,Math",MTH 30001,Mathematics,College of Natural Science
+STT 10001,Intro to Probability,"random variables, distributions",Beginner,"Probability,Stats",,Statistics,College of Natural Science
+STT 10002,Statistical Methods,"estimation, hypothesis tests, regression",Beginner,"Statistics,Inference",,Statistics,College of Natural Science
+STT 10003,Regression Analysis,"linear models, diagnostics",Beginner,"Regression,Stats",,Statistics,College of Natural Science
+STT 10004,Time Series,"ARIMA, forecasting",Beginner,"Time Series,Stats",,Statistics,College of Natural Science
+STT 20001,Design of Experiments,"ANOVA, factorial designs",Intermediate,"DOE,Stats",STT 10001,Statistics,College of Natural Science
+STT 20002,Intro to Probability,"random variables, distributions",Intermediate,"Probability,Stats",STT 10001,Statistics,College of Natural Science
+STT 20003,Statistical Methods,"estimation, hypothesis tests, regression",Intermediate,"Statistics,Inference",STT 10001,Statistics,College of Natural Science
+STT 20004,Regression Analysis,"linear models, diagnostics",Intermediate,"Regression,Stats",STT 10001,Statistics,College of Natural Science
+STT 30001,Time Series,"ARIMA, forecasting",Intermediate,"Time Series,Stats",STT 20001,Statistics,College of Natural Science
+STT 30002,Design of Experiments,"ANOVA, factorial designs",Intermediate,"DOE,Stats",STT 20001,Statistics,College of Natural Science
+STT 30003,Intro to Probability,"random variables, distributions",Intermediate,"Probability,Stats",STT 20001,Statistics,College of Natural Science
+STT 30004,Statistical Methods,"estimation, hypothesis tests, regression",Intermediate,"Statistics,Inference",STT 20001,Statistics,College of Natural Science
+STT 40001,Regression Analysis,"linear models, diagnostics",Advanced,"Regression,Stats",STT 30001,Statistics,College of Natural Science
+STT 40002,Time Series,"ARIMA, forecasting",Advanced,"Time Series,Stats",STT 30001,Statistics,College of Natural Science
+STT 40003,Design of Experiments,"ANOVA, factorial designs",Advanced,"DOE,Stats",STT 30001,Statistics,College of Natural Science
+STT 40004,Intro to Probability,"random variables, distributions",Advanced,"Probability,Stats",STT 30001,Statistics,College of Natural Science
+PHY 10001,Physics I,"mechanics, waves",Beginner,"Physics,Mechanics",,Physics,College of Natural Science
+PHY 10002,Physics II,electricity and magnetism,Beginner,"Physics,E&M",,Physics,College of Natural Science
+PHY 10003,Modern Physics,"relativity, quantum basics",Beginner,"Modern,Quantum",,Physics,College of Natural Science
+PHY 10004,Classical Mechanics,"Lagrangian, Hamiltonian",Beginner,"Mechanics,Physics",,Physics,College of Natural Science
+PHY 20001,Quantum Mechanics,"Schrödinger equation, operators",Intermediate,"Quantum,Physics",PHY 10001,Physics,College of Natural Science
+PHY 20002,Electrodynamics,"Maxwell's equations, EM waves",Intermediate,"E&M,Physics",PHY 10001,Physics,College of Natural Science
+PHY 20003,Physics I,"mechanics, waves",Intermediate,"Physics,Mechanics",PHY 10001,Physics,College of Natural Science
+PHY 20004,Physics II,electricity and magnetism,Intermediate,"Physics,E&M",PHY 10001,Physics,College of Natural Science
+PHY 30001,Modern Physics,"relativity, quantum basics",Intermediate,"Modern,Quantum",PHY 20001,Physics,College of Natural Science
+PHY 30002,Classical Mechanics,"Lagrangian, Hamiltonian",Intermediate,"Mechanics,Physics",PHY 20001,Physics,College of Natural Science
+PHY 30003,Quantum Mechanics,"Schrödinger equation, operators",Intermediate,"Quantum,Physics",PHY 20001,Physics,College of Natural Science
+PHY 30004,Electrodynamics,"Maxwell's equations, EM waves",Intermediate,"E&M,Physics",PHY 20001,Physics,College of Natural Science
+PHY 40001,Physics I,"mechanics, waves",Advanced,"Physics,Mechanics",PHY 30001,Physics,College of Natural Science
+PHY 40002,Physics II,electricity and magnetism,Advanced,"Physics,E&M",PHY 30001,Physics,College of Natural Science
+PHY 40003,Modern Physics,"relativity, quantum basics",Advanced,"Modern,Quantum",PHY 30001,Physics,College of Natural Science
+PHY 40004,Classical Mechanics,"Lagrangian, Hamiltonian",Advanced,"Mechanics,Physics",PHY 30001,Physics,College of Natural Science
+BIO 10001,Intro Biology,"cells, genetics, evolution",Beginner,Biology,,Biology,College of Natural Science
+BIO 10002,Genetics,"inheritance, molecular genetics",Beginner,"Genetics,Bio",,Biology,College of Natural Science
+BIO 10003,Microbiology,"microbes, immunity, disease",Beginner,"Micro,Bio",,Biology,College of Natural Science
+BIO 10004,Molecular Biology,"DNA/RNA/protein, regulation",Beginner,"Molecular,Bio",,Biology,College of Natural Science
+BIO 20001,Ecology,"populations, communities, ecosystems",Intermediate,"Ecology,Bio",BIO 10001,Biology,College of Natural Science
+BIO 20002,Intro Biology,"cells, genetics, evolution",Intermediate,Biology,BIO 10001,Biology,College of Natural Science
+BIO 20003,Genetics,"inheritance, molecular genetics",Intermediate,"Genetics,Bio",BIO 10001,Biology,College of Natural Science
+BIO 20004,Microbiology,"microbes, immunity, disease",Intermediate,"Micro,Bio",BIO 10001,Biology,College of Natural Science
+BIO 30001,Molecular Biology,"DNA/RNA/protein, regulation",Intermediate,"Molecular,Bio",BIO 20001,Biology,College of Natural Science
+BIO 30002,Ecology,"populations, communities, ecosystems",Intermediate,"Ecology,Bio",BIO 20001,Biology,College of Natural Science
+BIO 30003,Intro Biology,"cells, genetics, evolution",Intermediate,Biology,BIO 20001,Biology,College of Natural Science
+BIO 30004,Genetics,"inheritance, molecular genetics",Intermediate,"Genetics,Bio",BIO 20001,Biology,College of Natural Science
+BIO 40001,Microbiology,"microbes, immunity, disease",Advanced,"Micro,Bio",BIO 30001,Biology,College of Natural Science
+BIO 40002,Molecular Biology,"DNA/RNA/protein, regulation",Advanced,"Molecular,Bio",BIO 30001,Biology,College of Natural Science
+BIO 40003,Ecology,"populations, communities, ecosystems",Advanced,"Ecology,Bio",BIO 30001,Biology,College of Natural Science
+BIO 40004,Intro Biology,"cells, genetics, evolution",Advanced,Biology,BIO 30001,Biology,College of Natural Science
+BMB 10001,Intro Biochemistry,"proteins, enzymes, metabolism",Beginner,"Biochem,Bio",,Biochemistry & Molecular Biology,College of Natural Science
+BMB 10002,Metabolism,"carbs, lipids, amino acids",Beginner,"Metabolism,Biochem",,Biochemistry & Molecular Biology,College of Natural Science
+BMB 10003,Structural Biology,"protein structure, folding",Beginner,"Structure,Bio",,Biochemistry & Molecular Biology,College of Natural Science
+BMB 10004,Biophysical Chem,thermo/kinetics in biology,Beginner,"Biophysics,Chem",,Biochemistry & Molecular Biology,College of Natural Science
+BMB 20001,Intro Biochemistry,"proteins, enzymes, metabolism",Intermediate,"Biochem,Bio",BMB 10001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 20002,Metabolism,"carbs, lipids, amino acids",Intermediate,"Metabolism,Biochem",BMB 10001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 20003,Structural Biology,"protein structure, folding",Intermediate,"Structure,Bio",BMB 10001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 20004,Biophysical Chem,thermo/kinetics in biology,Intermediate,"Biophysics,Chem",BMB 10001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 30001,Intro Biochemistry,"proteins, enzymes, metabolism",Intermediate,"Biochem,Bio",BMB 20001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 30002,Metabolism,"carbs, lipids, amino acids",Intermediate,"Metabolism,Biochem",BMB 20001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 30003,Structural Biology,"protein structure, folding",Intermediate,"Structure,Bio",BMB 20001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 30004,Biophysical Chem,thermo/kinetics in biology,Intermediate,"Biophysics,Chem",BMB 20001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 40001,Intro Biochemistry,"proteins, enzymes, metabolism",Advanced,"Biochem,Bio",BMB 30001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 40002,Metabolism,"carbs, lipids, amino acids",Advanced,"Metabolism,Biochem",BMB 30001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 40003,Structural Biology,"protein structure, folding",Advanced,"Structure,Bio",BMB 30001,Biochemistry & Molecular Biology,College of Natural Science
+BMB 40004,Biophysical Chem,thermo/kinetics in biology,Advanced,"Biophysics,Chem",BMB 30001,Biochemistry & Molecular Biology,College of Natural Science
+DS 10001,Intro to Data Science,"pandas, visualization, basic ML",Beginner,"Data Science,Python",,Data Science,College of Natural Science
+DS 10002,Applied Machine Learning,supervised/unsupervised methods,Beginner,"ML,AI,DS",,Data Science,College of Natural Science
+DS 10003,Big Data Systems,"Spark, distributed data pipelines",Beginner,"Big Data,Systems",,Data Science,College of Natural Science
+DS 10004,Data Visualization,storytelling with charts,Beginner,"Viz,Altair",,Data Science,College of Natural Science
+DS 20001,MLOps Fundamentals,"model serving, monitoring",Intermediate,"MLOps,DevOps",DS 10001,Data Science,College of Natural Science
+DS 20002,Intro to Data Science,"pandas, visualization, basic ML",Intermediate,"Data Science,Python",DS 10001,Data Science,College of Natural Science
+DS 20003,Applied Machine Learning,supervised/unsupervised methods,Intermediate,"ML,AI,DS",DS 10001,Data Science,College of Natural Science
+DS 20004,Big Data Systems,"Spark, distributed data pipelines",Intermediate,"Big Data,Systems",DS 10001,Data Science,College of Natural Science
+DS 30001,Data Visualization,storytelling with charts,Intermediate,"Viz,Altair",DS 20001,Data Science,College of Natural Science
+DS 30002,MLOps Fundamentals,"model serving, monitoring",Intermediate,"MLOps,DevOps",DS 20001,Data Science,College of Natural Science
+DS 30003,Intro to Data Science,"pandas, visualization, basic ML",Intermediate,"Data Science,Python",DS 20001,Data Science,College of Natural Science
+DS 30004,Applied Machine Learning,supervised/unsupervised methods,Intermediate,"ML,AI,DS",DS 20001,Data Science,College of Natural Science
+DS 40001,Big Data Systems,"Spark, distributed data pipelines",Advanced,"Big Data,Systems",DS 30001,Data Science,College of Natural Science
+DS 40002,Data Visualization,storytelling with charts,Advanced,"Viz,Altair",DS 30001,Data Science,College of Natural Science
+DS 40003,MLOps Fundamentals,"model serving, monitoring",Advanced,"MLOps,DevOps",DS 30001,Data Science,College of Natural Science
+DS 40004,Intro to Data Science,"pandas, visualization, basic ML",Advanced,"Data Science,Python",DS 30001,Data Science,College of Natural Science
+CHM 10001,General Chemistry I,"stoichiometry, thermodynamics, bonding",Beginner,Chemistry,,Chemistry,College of Natural Science
+CHM 10002,General Chemistry II,"equilibria, kinetics, electrochemistry",Beginner,Chemistry,,Chemistry,College of Natural Science
+CHM 10003,Organic Chemistry I,"structure, reactions of organics",Beginner,"Organic,Chem",,Chemistry,College of Natural Science
+CHM 10004,Organic Chemistry II,"spectroscopy, mechanisms",Beginner,"Organic,Chem",,Chemistry,College of Natural Science
+CHM 20001,Physical Chemistry,"quantum, thermo, kinetics",Intermediate,"P-Chem,Chem",CHM 10001,Chemistry,College of Natural Science
+CHM 20002,Analytical Chemistry,"instrumental analysis, separations",Intermediate,"Analytical,Chem",CHM 10001,Chemistry,College of Natural Science
+CHM 20003,General Chemistry I,"stoichiometry, thermodynamics, bonding",Intermediate,Chemistry,CHM 10001,Chemistry,College of Natural Science
+CHM 20004,General Chemistry II,"equilibria, kinetics, electrochemistry",Intermediate,Chemistry,CHM 10001,Chemistry,College of Natural Science
+CHM 30001,Organic Chemistry I,"structure, reactions of organics",Intermediate,"Organic,Chem",CHM 20001,Chemistry,College of Natural Science
+CHM 30002,Organic Chemistry II,"spectroscopy, mechanisms",Intermediate,"Organic,Chem",CHM 20001,Chemistry,College of Natural Science
+CHM 30003,Physical Chemistry,"quantum, thermo, kinetics",Intermediate,"P-Chem,Chem",CHM 20001,Chemistry,College of Natural Science
+CHM 30004,Analytical Chemistry,"instrumental analysis, separations",Intermediate,"Analytical,Chem",CHM 20001,Chemistry,College of Natural Science
+CHM 40001,General Chemistry I,"stoichiometry, thermodynamics, bonding",Advanced,Chemistry,CHM 30001,Chemistry,College of Natural Science
+CHM 40002,General Chemistry II,"equilibria, kinetics, electrochemistry",Advanced,Chemistry,CHM 30001,Chemistry,College of Natural Science
+CHM 40003,Organic Chemistry I,"structure, reactions of organics",Advanced,"Organic,Chem",CHM 30001,Chemistry,College of Natural Science
+CHM 40004,Organic Chemistry II,"spectroscopy, mechanisms",Advanced,"Organic,Chem",CHM 30001,Chemistry,College of Natural Science
